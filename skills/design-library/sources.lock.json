@@ -1,0 +1,229 @@
+{
+  "licenses/MengTo-LICENSE.txt": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/LICENSE",
+    "git_blob": "b3a5f823a69b4b010f92930ac09e8a776daf65c6",
+    "sha256": "b2a071ba22fefd803f4e9d1f5c777dd79c62d191695586a1a73fd4d0ebd051c6"
+  },
+  "licenses/posts-design-LICENSE.txt": {
+    "source": "https://github.com/posts-design/skills/blob/d82e015dcf5377bb237d0a141f52312d61d34003/LICENSE",
+    "git_blob": "b5d2dd5500a516e956d75a2aab3dcc9a8bb963d3",
+    "sha256": "b0a8b5b09c783d6df55bae4815b59f03b71b235fca1d44b729291e7aeeccc131"
+  },
+  "references/meng-to/3d-feature-objects/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/3d-feature-objects/SKILL.md",
+    "git_blob": "2a85917dca1b531edb3daa270f9fa07febeb1e4d",
+    "sha256": "de3e0fb7a25de6361ee863b2c0a9ee6510afc18b451d00edcc5b6f5111247b7d"
+  },
+  "references/meng-to/3d-floorplan-intro/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/f83641b8d988b3fb63e20365fd3d47d9cb29dbb7/agent-skills/3d/3d-floorplan-intro/SKILL.md",
+    "git_blob": "480c890494ff35a9e07c792310f51a3e4f787fe3",
+    "sha256": "9b1a61c79dee7a892011ae3f3737f33286d0646276b429a3754d9ee83d1b5e4e"
+  },
+  "references/meng-to/3d-floorplan-intro/references/blueprint-plan-canvas.md": {
+    "source": "https://github.com/MengTo/Skills/blob/f83641b8d988b3fb63e20365fd3d47d9cb29dbb7/agent-skills/3d/3d-floorplan-intro/references/blueprint-plan-canvas.md",
+    "git_blob": "c754b73b72af70727484d3649c69b9525961ed57",
+    "sha256": "3d052642ff146dee033c184b9bb2e0d1d3c8d846da973a528aa9b5506b9dbcc3"
+  },
+  "references/meng-to/3d-floorplan-intro/references/origami-clay-fold.md": {
+    "source": "https://github.com/MengTo/Skills/blob/f83641b8d988b3fb63e20365fd3d47d9cb29dbb7/agent-skills/3d/3d-floorplan-intro/references/origami-clay-fold.md",
+    "git_blob": "5aa8d39a939788922936e7b4510253f45715fc04",
+    "sha256": "e671b93fd92c9c7c69ef7454f7ead1eaf98c8f8568d614730e9030bd6728d4ca"
+  },
+  "references/meng-to/3d-floorplan-intro/references/relief-props-and-perf.md": {
+    "source": "https://github.com/MengTo/Skills/blob/f83641b8d988b3fb63e20365fd3d47d9cb29dbb7/agent-skills/3d/3d-floorplan-intro/references/relief-props-and-perf.md",
+    "git_blob": "9c6cf132751cc3e0b053ff151e570ce3c1bae62e",
+    "sha256": "1c7e623d30e1ed73737392dcdf27d5a728920a007974ecf81022bb278c0a1219"
+  },
+  "references/meng-to/3d-metal-material/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/3d-metal-material/SKILL.md",
+    "git_blob": "83ee5d94164b8ef13910195405890005e6036de9",
+    "sha256": "db4911870fc3717d99d71016c0afc38a7f61b1b43f3bfaa8d501cdf69301462e"
+  },
+  "references/meng-to/3d-orbit-inspect-demo/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/3d-orbit-inspect-demo/SKILL.md",
+    "git_blob": "e56030894f5a7ec438a89675610b6b22e162847d",
+    "sha256": "70011ca8c3c67185088f3171f94fb55dbbcd6a79e46fe4e0fc90b2d0b7317240"
+  },
+  "references/meng-to/3d-virtual-tour/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/3d/3d-virtual-tour/SKILL.md",
+    "git_blob": "69a0d661c0ded474a0d35734e62270e726fbbb3c",
+    "sha256": "e1626474c570185db9a41baba57baac8c551620e98203a90a56e03fcc5a44e86"
+  },
+  "references/meng-to/3d-virtual-tour/REFERENCES.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/3d/3d-virtual-tour/REFERENCES.md",
+    "git_blob": "385fe9efa7565f1ae5a4dedf09042ccfb11b838f",
+    "sha256": "4b2b8272f7f1f276416a3d412e5b475cd2c9fcc0e48778f8dec9e38ff7f70e74"
+  },
+  "references/meng-to/animate-ink-landscapes/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/d84065d6b19f4a2cf69b550e342d651a82411840/agent-skills/web-design/animate-ink-landscapes/SKILL.md",
+    "git_blob": "8ae42cb413b60d623c41309d7179fd5befba1ddd",
+    "sha256": "ee5029c5c705a0904743ea0fed4bdb71ea5d1ca5deef9e8274d25b2df53b212c"
+  },
+  "references/meng-to/build-threejs-scroll-worlds/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/build-threejs-scroll-worlds/SKILL.md",
+    "git_blob": "8996aca04d8d0df3311e0b1e2d1208176a18ede9",
+    "sha256": "6687654772a96b4a9d9900508835535f8e679ed142e866d70c3a425a9c872fac"
+  },
+  "references/meng-to/build-threejs-scroll-worlds/references/kage-anatomy.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/build-threejs-scroll-worlds/references/kage-anatomy.md",
+    "git_blob": "f3fa9a7ba5f956365190e4236bd4e259abaea447",
+    "sha256": "0f14a21eef2fcac4d9e43be42ca93c049d82e2fdf3430857d7fe5b0d8080651e"
+  },
+  "references/meng-to/build-threejs-scroll-worlds/references/quality-and-qa.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/build-threejs-scroll-worlds/references/quality-and-qa.md",
+    "git_blob": "f51175e200c1750c4f998005552e2addbd888ad8",
+    "sha256": "4f422973f46d4ec3a9eead3e4816998a33fd5ba78ddff0c3dbd17b5ebf204eaf"
+  },
+  "references/meng-to/build-threejs-scroll-worlds/references/realtime-architecture.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/build-threejs-scroll-worlds/references/realtime-architecture.md",
+    "git_blob": "0393793dfce11ed030aa30d2c6eafb6bb499131d",
+    "sha256": "7fb3b83935536a3cc8b9563998fba71d036450579f55a72e1da260fe523d6a5c"
+  },
+  "references/meng-to/build-threejs-scroll-worlds/references/world-bible.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/build-threejs-scroll-worlds/references/world-bible.md",
+    "git_blob": "28e53918a8afd448ddce0446df5bab185b187801",
+    "sha256": "292600301358e93e20794eae093f539348358aa0db433fab84633fdae9d08f65"
+  },
+  "references/meng-to/build-wireframe-scan-reveal/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/build-wireframe-scan-reveal/SKILL.md",
+    "git_blob": "a89ba27aafc449f3da1c65fdfd24a733dfd07af8",
+    "sha256": "2ac7be8533be5e769825110446f9365169a5772f3155ec5fab8b581a51168dde"
+  },
+  "references/meng-to/character-turnaround-sheet/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/game-development/character-turnaround-sheet/SKILL.md",
+    "git_blob": "1bccf4cf06bd365ad83d75ed7365e69d567cbe7d",
+    "sha256": "0a89455d5817e264a50a4cbeef1dade33fdba41681baa1cd1534950b8051e185"
+  },
+  "references/meng-to/cinematic-scroll-storytelling/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md",
+    "git_blob": "050b9044e21809d8398bd1a78e8c0e7348488bd6",
+    "sha256": "3e203d1a38917004396f07b5887418e9e13dc832506754f5a4ad6303525b1572"
+  },
+  "references/meng-to/design-first-ui-prompting/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/ui/design-first-ui-prompting/SKILL.md",
+    "git_blob": "e5a1a2a23d824dc9bd91aa238565becf05e6d2cf",
+    "sha256": "5e3d4db0eb0ea983f2bedb90f28f358901c292388a7889e2f66ac133ceff743c"
+  },
+  "references/meng-to/design-glass-game-hud/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/game-development/design-glass-game-hud/SKILL.md",
+    "git_blob": "4979e907aa1e334ca0bb0da4ac6341795b1a612a",
+    "sha256": "52251370a1e926690b54c10f00d797a83690a44b6cc7f268bf98227f55cb86bb"
+  },
+  "references/meng-to/design-neoclassical-pages/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/d84065d6b19f4a2cf69b550e342d651a82411840/agent-skills/web-design/design-neoclassical-pages/SKILL.md",
+    "git_blob": "b9a1b3cdc3b1dbbc901846d5c3169f1dc36c91ae",
+    "sha256": "ab76114e29db260743dd3dfda1b6d8580935157354bc1cf37b5e01a004cbc051"
+  },
+  "references/meng-to/editorial-tech/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/editorial-tech/SKILL.md",
+    "git_blob": "db607f4a7dc52ae386cf60a634eff008906ec7ca",
+    "sha256": "9f032de321c81b2e7ae7fa451d6b3c7bdb7dfbf082ff735e5af4868e3a0b9300"
+  },
+  "references/meng-to/light-a-threejs-workspace/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/light-a-threejs-workspace/SKILL.md",
+    "git_blob": "3949bf9e1f377b2de7a0ce31c0068eb431460787",
+    "sha256": "1a5890f1d1be5ed8bb44c6598d88fd805ae38bda1c4861c50a0625d5395ffac8"
+  },
+  "references/meng-to/reveal-ink-on-hover/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/d84065d6b19f4a2cf69b550e342d651a82411840/agent-skills/web-design/reveal-ink-on-hover/SKILL.md",
+    "git_blob": "0bf89fd416bbfaf3aabba3171cd99ef57d74a187",
+    "sha256": "c57e7fb83189b1d8b61a8e11b23eeed88fdb1b0a39dc184dfab92ee535636e9f"
+  },
+  "references/meng-to/rig-modular-characters/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/3d/rig-modular-characters/SKILL.md",
+    "git_blob": "aae8fba24d23b7927b3027dc2da8189cf1a35f29",
+    "sha256": "9320ebc830d1df44c6148053c49e08efa1287a57294111564e6654ead5440da7"
+  },
+  "references/meng-to/rig-modular-characters/MOVEMENT.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/3d/rig-modular-characters/MOVEMENT.md",
+    "git_blob": "ee9ea64b7e5591c118748e36f0948da3e2b64c1a",
+    "sha256": "f5f6e3fb8312fe3cc865165a35c4a474a5f7963a4ae0607e422b14107e20ea33"
+  },
+  "references/meng-to/rig-modular-characters/OUTRO.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/3d/rig-modular-characters/OUTRO.md",
+    "git_blob": "64c90d724ed4f37052674e5b4bf9c35202b46009",
+    "sha256": "520ddbab2551ae8e17f93ab10fa496929ed342903a76474a1cdbd6d088c43a2d"
+  },
+  "references/meng-to/rig-modular-characters/PRODUCTION.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/3d/rig-modular-characters/PRODUCTION.md",
+    "git_blob": "950a756e2f8d38cc4741de31d63927df97e9c23b",
+    "sha256": "dd547ebf2f16fa76c2b85182f5662e686d0095476c56f5e8242209370a9aaead"
+  },
+  "references/meng-to/rig-modular-characters/REFERENCES.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/3d/rig-modular-characters/REFERENCES.md",
+    "git_blob": "1481c8f5bf08693257a637b6751008ed3cef2d81",
+    "sha256": "f396d26240fc88a100184e1bf72d180e19fe7f72a9aae50ef2a99c0b4d9a95ff"
+  },
+  "references/meng-to/segmented-field-menu/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/ui/segmented-field-menu/SKILL.md",
+    "git_blob": "7f77238c5cce94cddfb9cf73ffd8d81a2c622840",
+    "sha256": "6569bb8d92ee92dab5ff5a46cb0244408968b69717349cb468b214b9e6f557b8"
+  },
+  "references/meng-to/skeuomorphic-ui/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/skeuomorphic-ui/SKILL.md",
+    "git_blob": "c13194f30f4503b332124a532b03849e45fdd4d9",
+    "sha256": "2de1673864f136b05b10a17fcf987f39864f30a716250b98e09ce669525292e4"
+  },
+  "references/meng-to/technical-wireframe-info-layout/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/technical-wireframe-info-layout/SKILL.md",
+    "git_blob": "d47a87edb1576d2a79b84989bcf8abbc30539f9d",
+    "sha256": "1960e7805000cece8f3d5edd87d89232e31caa5d43a9000842bb29cad4de5597"
+  },
+  "references/meng-to/threejs/reference.md": {
+    "source": "https://github.com/MengTo/Skills/blob/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/threejs/SKILL.md",
+    "git_blob": "5aa0672f5e52215aed117b80c79b780409a70b94",
+    "sha256": "e6ebd6e0354b7d05fbfb87a63403b6c2a8c62450f86ff7a9316d55283d586813"
+  },
+  "references/posts-design/copy-post-style/reference.md": {
+    "source": "https://github.com/posts-design/skills/blob/d82e015dcf5377bb237d0a141f52312d61d34003/copy-post-style/SKILL.md",
+    "git_blob": "fa0f0e1c674987d3a5a5e04358fca14be93ccd36",
+    "sha256": "4be776b4f8cd8b07e6bc2c56f5b3e21de772b8cf539f4034f6ef35c83b4c3f47"
+  },
+  "references/posts-design/copy-post-style/measure.mjs": {
+    "source": "https://github.com/posts-design/skills/blob/d82e015dcf5377bb237d0a141f52312d61d34003/copy-post-style/measure.mjs",
+    "git_blob": "4d8fe47230d96e7c195e36dbb3783c428fb302e7",
+    "sha256": "c95a74f4facf0e06c2f26984787c7b3b523899e28519d67e4af5a52c6283d819"
+  },
+  "references/posts-design/get-device-frames/frame.mjs": {
+    "source": "https://github.com/posts-design/skills/blob/d82e015dcf5377bb237d0a141f52312d61d34003/get-device-frames/frame.mjs",
+    "git_blob": "021168495038686d0a6c8cddf3a6741ac8ae3aad",
+    "sha256": "97d6dae9252abfd3314219a8c10f9007a92b9f9f8e6b3342409384cb54da36fd",
+    "adaptation": "Scale from the integer viewport width so --width matches the output PNG."
+  },
+  "references/posts-design/get-device-frames/reference.md": {
+    "source": "https://github.com/posts-design/skills/blob/d82e015dcf5377bb237d0a141f52312d61d34003/get-device-frames/SKILL.md",
+    "git_blob": "e8476280244a7fe80c53559dc94753ca1950b352",
+    "sha256": "5c2a433e7e26f5cfc37f138c21549f962af06b97bb0373c5162746156d7a82f7"
+  },
+  "references/posts-design/x-strips/reference.md": {
+    "source": "https://github.com/posts-design/skills/blob/d82e015dcf5377bb237d0a141f52312d61d34003/x-strips/SKILL.md",
+    "git_blob": "269933e055d9672d0febb19790b428c0e738c998",
+    "sha256": "fd728621de5d1eb66b8231d494514e12c1df4a9fc185b67f36c0efb092203c8f"
+  },
+  "references/posts-design/x-strips/render.mjs": {
+    "source": "https://github.com/posts-design/skills/blob/d82e015dcf5377bb237d0a141f52312d61d34003/x-strips/render.mjs",
+    "git_blob": "560a78f1fe63008df57e3801b99eb84526eabfc4",
+    "sha256": "bfdb56b4435d5779a652f6448edf1a33381e54e6a65e647a9b8525726349c8a1"
+  },
+  "references/posts-design/x-strips/template.html": {
+    "source": "https://github.com/posts-design/skills/blob/d82e015dcf5377bb237d0a141f52312d61d34003/x-strips/template.html",
+    "git_blob": "48187fbed75eb92716a1e34958acd835a4b4b485",
+    "sha256": "d28ac2cc38ba2bc93f79bed4220d7c788c36776c3648a8c9bd612058414194f2"
+  },
+  "licenses/Flexoki-LICENSE.txt": {
+    "source": "https://github.com/kepano/flexoki/blob/8d723bac4a9ac46adfdf99d42155286977aac72a/LICENSE",
+    "git_blob": "69f9d59d314fae830ee7f20307bf2bc27cfa850f",
+    "sha256": "b0aeda2f9ebf5e09c6bfbf9323813ebeaedeabcc8cb441323c9f47aef9b05ba3"
+  },
+  "licenses/Fluent-Emoji-LICENSE.txt": {
+    "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+    "git_blob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5",
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+  },
+  "references/curated/flexoki/palette.json": {
+    "source": "https://github.com/kepano/flexoki/blob/8d723bac4a9ac46adfdf99d42155286977aac72a/css/flexoki.css",
+    "git_blob": "07e39d590f22a9ed7643dede59fda1e376908df3",
+    "sha256": "7bd24daaddad5c50939920d27e3c96d197c2a71da3fc46194643e2cdc4405792",
+    "adaptation": "Only the validated Flexoki colour names and hex values, converted from CSS variables to JSON."
+  }
+}

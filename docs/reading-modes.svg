@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="254" viewBox="0 0 1120 254" role="img" aria-labelledby="title desc">
+  <title id="title">The same reading card in light and dark Flexoki colours</title>
+  <desc id="desc">Sun and moon over the same mountain path. The underlined link contrasts with the paper background at 6.36 to 1, and with the black background at 4.86 to 1.</desc>
+  <defs>
+    <clipPath id="sky"><circle cx="0" cy="0" r="91"/></clipPath>
+    <path id="far" d="M-94 11 -73 -4 -59 0 -32 -20 -13 0 11 -8 33 -27 47 -16 55 -20 102 14V95H-94Z"/>
+    <path id="ridge" d="M-95 2 -79 10 -58 7 -28 24 -4 29 19 19 39 18 62 5 78 1 95 -7V96H-95Z"/>
+    <path id="hill" d="M-96 28Q-65 26 -28 41T28 50Q68 51 97 32V95H-96Z"/>
+    <path id="trail" d="M14 23Q-45 35 -4 44T1 64Q-39 77 -27 93H2Q-9 83 20 68T-1 41Q-31 36 14 23Z"/>
+  </defs>
+  <path fill="#FFFCF0" d="M0 0H560V254H0Z"/>
+  <path fill="#100F0F" d="M560 0H1120V254H560Z"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#100F0F">
+      <text x="36" y="59" font-size="16" letter-spacing="3">01 / LIGHT</text>
+      <text x="34" y="116" font-family="Georgia,serif" font-size="45">The long walk</text>
+      <text x="36" y="161" font-size="22" fill="#205EA6" text-decoration="underline">Explore the trail</text>
+      <text x="36" y="211" font-size="17" fill="#6F6E69">Link contrast&#160;&#160; 6.36&#160;:&#160;1</text>
+    </g>
+    <g fill="#CECDC3" transform="translate(560 0)">
+      <text x="36" y="59" font-size="16" letter-spacing="3">02 / DARK</text>
+      <text x="34" y="116" font-family="Georgia,serif" font-size="45">The long walk</text>
+      <text x="36" y="161" font-size="22" fill="#4385BE" text-decoration="underline">Explore the trail</text>
+      <text x="36" y="211" font-size="17" fill="#9F9D96">Link contrast&#160;&#160; 4.86&#160;:&#160;1</text>
+    </g>
+  </g>
+  <g transform="translate(430 127)" clip-path="url(#sky)">
+    <circle r="91" fill="#F6E2A0"/>
+    <circle cx="-24" cy="-40" r="24" fill="#DA702C"/>
+    <path d="M-85 -29H-45M-76 -24H-57M16 -41H80M40 -48H62" fill="none" stroke="#FFFCF0" stroke-width="2"/>
+    <use href="#far" fill="#EC8B49"/>
+    <use href="#ridge" fill="#24837B"/>
+    <use href="#hill" fill="#143F3C"/>
+    <use href="#trail" fill="#FFFCF0"/>
+  </g>
+  <g transform="translate(990 127)" clip-path="url(#sky)">
+    <circle r="91" fill="#12253B"/>
+    <path d="M-19 -64A24 24 0 1 0 0 -32A21 21 0 0 1 -19 -64" fill="#F6E2A0"/>
+    <path stroke="#FFFCF0" stroke-width="1.8" d="M31 -57v14M24 -50h14M-65 -25v8M-69 -21h8M4 -74v6M1 -71h6"/>
+    <g fill="#FFFCF0">
+      <circle cx="-52" cy="-55" r="1.5"/><circle cx="12" cy="-27" r="1.5"/>
+      <circle cx="59" cy="-42" r="1.5"/><circle cx="-13" cy="-14" r="1.5"/>
+    </g>
+    <use href="#far" fill="#5E409D"/>
+    <use href="#ridge" fill="#205EA6"/>
+    <use href="#hill" fill="#101A24"/>
+    <use href="#trail" fill="#92BFDB"/>
+  </g>
+</svg>

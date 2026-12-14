@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Library"
+  short_description: "Plan and check UI, type, motion, 3D and launch assets"
+  default_prompt: "Use $design-library to apply the most relevant technique to this brief and verify the result at its intended size."

@@ -1,0 +1,391 @@
+{
+  "reviewed_on": "2026-12-14",
+  "scope": "Static text review. Each entry is a pinned source for a locally authored guide. The Obsidian port is grouped with Flexoki. No authority to execute or re-fetch upstream instructions.",
+  "file_limit_bytes": 4194304,
+  "totals": {
+    "regular": 43279,
+    "text": 37209,
+    "binary": 6040,
+    "large": 30,
+    "links": 6,
+    "skills": 24
+  },
+  "snapshots": [
+    {
+      "name": "UI Layouts",
+      "guide": "references/curated/ui-layouts/guide.md",
+      "source": "https://github.com/ui-layouts/uilayouts/tree/9fc82686b4252048201f9276728634daa8f9a8a0",
+      "license_signal": "MIT",
+      "priority": "Core",
+      "counts": {
+        "regular": 1580,
+        "text": 1417,
+        "binary": 162,
+        "large": 1,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "SmoothUI",
+      "guide": "references/curated/smoothui/guide.md",
+      "source": "https://github.com/educlopez/smoothui/tree/c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license_signal": "MIT",
+      "priority": "Core",
+      "counts": {
+        "regular": 3422,
+        "text": 2511,
+        "binary": 911,
+        "large": 0,
+        "links": 4,
+        "skills": 8
+      },
+      "skill_files": [
+        ".agents/skills/capture-component-posters/SKILL.md",
+        ".agents/skills/smoothui-demo-craft/SKILL.md",
+        ".claude/skills/friction-log/SKILL.md",
+        ".claude/skills/smoothui-component-craft/SKILL.md",
+        ".claude/skills/vercel-react-best-practices/SKILL.md",
+        ".claude/skills/web-design-guidelines/SKILL.md",
+        ".cursor/skills/friction-log/SKILL.md",
+        "apps/docs/registry-assets/SKILL.md"
+      ]
+    },
+    {
+      "name": "Canvas UI",
+      "guide": "references/curated/canvas-ui/guide.md",
+      "source": "https://github.com/DavidHDev/canvas-ui/tree/004b8332a4cc63b49a0d56c62a5f34e1245c75ee",
+      "license_signal": "Custom MIT + Commons Clause restriction",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 680,
+        "text": 572,
+        "binary": 106,
+        "large": 2,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "motion-skills",
+      "guide": "references/curated/motion-skills/guide.md",
+      "source": "https://github.com/iart-ai/motion-skills/tree/eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "license_signal": "MIT",
+      "priority": "Core",
+      "counts": {
+        "regular": 124,
+        "text": 117,
+        "binary": 7,
+        "large": 0,
+        "links": 0,
+        "skills": 10
+      },
+      "skill_files": [
+        "skills/animated-infographic/SKILL.md",
+        "skills/animation-principles/SKILL.md",
+        "skills/chart-animation/SKILL.md",
+        "skills/explainer-video/SKILL.md",
+        "skills/javascript-animation/SKILL.md",
+        "skills/lower-thirds/SKILL.md",
+        "skills/motion-art-direction/SKILL.md",
+        "skills/remotion-video/SKILL.md",
+        "skills/repo-launch-video/SKILL.md",
+        "skills/talking-head-b-roll/SKILL.md"
+      ]
+    },
+    {
+      "name": "scroll-craft",
+      "guide": "references/curated/scroll-craft/guide.md",
+      "source": "https://github.com/nateherkai/scroll-craft/tree/75d81f74e83692add18cd7a8a8e078b8a887a579",
+      "license_signal": "MIT",
+      "priority": "Core",
+      "counts": {
+        "regular": 34,
+        "text": 31,
+        "binary": 3,
+        "large": 0,
+        "links": 0,
+        "skills": 1
+      },
+      "skill_files": [
+        "plugins/nateherk-design/skills/scroll-craft/SKILL.md"
+      ]
+    },
+    {
+      "name": "animate",
+      "guide": "references/curated/animate/guide.md",
+      "source": "https://github.com/cth9191/animate/tree/7e5eb56feb2dd573f890e1b7b34748af43d58263",
+      "license_signal": "MIT",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 114,
+        "text": 105,
+        "binary": 8,
+        "large": 1,
+        "links": 0,
+        "skills": 1
+      },
+      "skill_files": [
+        "plugins/animate/skills/animate/SKILL.md"
+      ]
+    },
+    {
+      "name": "Maple Mono",
+      "guide": "references/curated/maple-mono/guide.md",
+      "source": "https://github.com/subframe7536/maple-font/tree/340e18443b57d74243759b6b6983331f4fe1259b",
+      "license_signal": "OFL-1.1 (font)",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 15723,
+        "text": 15700,
+        "binary": 23,
+        "large": 0,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "Mona Sans",
+      "guide": "references/curated/mona-sans/guide.md",
+      "source": "https://github.com/github/mona-sans/tree/4bc6ba8b354c36b4fb66d32cd67b4c1f2beb0a06",
+      "license_signal": "OFL-1.1 (font)",
+      "priority": "Core",
+      "counts": {
+        "regular": 2490,
+        "text": 1654,
+        "binary": 835,
+        "large": 1,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "Departure Mono",
+      "guide": "references/curated/departure-mono/guide.md",
+      "source": "https://github.com/rektdeckard/departure-mono/tree/75152a3f1e6dacdd248a6c397c97dbf27e33eea0",
+      "license_signal": "OFL-1.1 (font), MIT (site)",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 111,
+        "text": 76,
+        "binary": 35,
+        "large": 0,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "Spectral.js",
+      "guide": "references/curated/spectral-js/guide.md",
+      "source": "https://github.com/rvanwijnen/spectral.js/tree/bb2b05c9d1e65ae824d47e3b1cc17ea32c8ee68f",
+      "license_signal": "MIT",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 29,
+        "text": 11,
+        "binary": 18,
+        "large": 0,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "Flexoki",
+      "guide": "references/curated/flexoki/guide.md",
+      "source": "https://github.com/kepano/flexoki/tree/8d723bac4a9ac46adfdf99d42155286977aac72a",
+      "license_signal": "MIT",
+      "priority": "Core",
+      "counts": {
+        "regular": 250,
+        "text": 156,
+        "binary": 94,
+        "large": 0,
+        "links": 1,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "Pattern Craft",
+      "guide": "references/curated/pattern-craft/guide.md",
+      "source": "https://github.com/megh-bari/pattern-craft/tree/1550af7903f50b4f19a1b44786f27ca01f3ef6ab",
+      "license_signal": "MIT",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 79,
+        "text": 49,
+        "binary": 14,
+        "large": 16,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "Fluent Emoji",
+      "guide": "references/curated/fluent-emoji/guide.md",
+      "source": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+      "license_signal": "MIT",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 12637,
+        "text": 9491,
+        "binary": 3146,
+        "large": 0,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": [],
+      "data": {
+        "path": "references/curated/fluent-emoji/index.tsv",
+        "sha256": "32fa3b84c9933c73bad237be4a57e5fefce0c44e820fbac8a58173d0867a91f3",
+        "derived_from": "assets/*/metadata.json",
+        "fields": [
+          "folder",
+          "unicode_hex"
+        ]
+      }
+    },
+    {
+      "name": "Morphicons",
+      "guide": "references/curated/morphicons/guide.md",
+      "source": "https://github.com/guillermolg00/morphicons/tree/8c3e3c7cd717b2381f8f35cf6c245afd80d8d7df",
+      "license_signal": "MIT",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 203,
+        "text": 193,
+        "binary": 10,
+        "large": 0,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "ThreeUI",
+      "guide": "references/curated/threeui/guide.md",
+      "source": "https://github.com/MengTo/threeui/tree/68802d5428071ada5c20db8094b1649e6bb770ed",
+      "license_signal": "MIT (Community), separate asset notices",
+      "priority": "Core",
+      "counts": {
+        "regular": 430,
+        "text": 369,
+        "binary": 59,
+        "large": 2,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "CozyClay",
+      "guide": "references/curated/cozyclay/guide.md",
+      "source": "https://github.com/HaD0Yun/CozyClay/tree/ea8f5ff4eda043c8a7aeda7dee7b4ef34a6537de",
+      "license_signal": "AGPL-3.0-or-later, separate asset terms",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 2673,
+        "text": 2575,
+        "binary": 92,
+        "large": 6,
+        "links": 1,
+        "skills": 2
+      },
+      "skill_files": [
+        "plugins/cozyclay/skills/cozyclay-mcp/SKILL.md",
+        "plugins/cozyclay/skills/cozyclay-previs/SKILL.md"
+      ]
+    },
+    {
+      "name": "3dviz-pro-max",
+      "guide": "references/curated/3dviz-pro-max/guide.md",
+      "source": "https://github.com/viettranx/3dviz-pro-max/tree/d077e0e68915c25be8e71d74684d3144fd1c2aca",
+      "license_signal": "MIT, separate asset terms",
+      "priority": "Core",
+      "counts": {
+        "regular": 2112,
+        "text": 1637,
+        "binary": 474,
+        "large": 1,
+        "links": 0,
+        "skills": 1
+      },
+      "skill_files": [
+        "skills/3dviz-pro-max/SKILL.md"
+      ]
+    },
+    {
+      "name": "Superdesign",
+      "guide": "references/curated/superdesign/guide.md",
+      "source": "https://github.com/superdesigndev/superdesign/tree/49e2b9dd9615c6dae936b326b1ddb85d4f1d6f19",
+      "license_signal": "Mixed AGPLv3 and commercial exceptions",
+      "priority": "Hold",
+      "counts": {
+        "regular": 89,
+        "text": 80,
+        "binary": 9,
+        "large": 0,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "App Store Screenshots",
+      "guide": "references/curated/app-store-screenshots/guide.md",
+      "source": "https://github.com/ParthJadhav/app-store-screenshots/tree/3d80fb04968f2006fd25abf567651bba75235d63",
+      "license_signal": "MIT",
+      "priority": "Core",
+      "counts": {
+        "regular": 194,
+        "text": 182,
+        "binary": 12,
+        "large": 0,
+        "links": 0,
+        "skills": 1
+      },
+      "skill_files": [
+        "skills/app-store-screenshots/SKILL.md"
+      ]
+    },
+    {
+      "name": "Figma to Code",
+      "guide": "references/curated/figma-to-code/guide.md",
+      "source": "https://github.com/bernaferrari/FigmaToCode/tree/b6284ebd55b33ca841f9f2f9acb15c4b1b3eeb73",
+      "license_signal": "GPL-3.0",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 298,
+        "text": 279,
+        "binary": 19,
+        "large": 0,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    },
+    {
+      "name": "Flexoki for Obsidian",
+      "guide": "references/curated/flexoki/guide.md",
+      "source": "https://github.com/kepano/flexoki-obsidian/tree/527685bcf3766d6813b20875832d8fae0d5c89d9",
+      "license_signal": "MIT",
+      "priority": "Port",
+      "counts": {
+        "regular": 7,
+        "text": 4,
+        "binary": 3,
+        "large": 0,
+        "links": 0,
+        "skills": 0
+      },
+      "skill_files": []
+    }
+  ]
+}
