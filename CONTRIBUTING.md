@@ -21,4 +21,6 @@ python3 -B -m unittest discover -s tests -v
 
 The first command checks the skill structure, catalog, local file links, imported data and source hashes. The tests cover repository documentation, repeat installs, upgrades, unexpected edits and recovery. Neither command runs the optional Posts renderers.
 
+For changes to the README demos, follow the [browser checks](examples/README.md#browser-checks) and inspect the desktop and phone captures. Keep demo assets outside the installed skill.
+
 In your pull request, include the brief, the decision that changed and what you verified. Separate observed results from checks that still require a browser or device. Use synthetic fixtures or material cleared for publication. Report sensitive issues through the [security policy](SECURITY.md).

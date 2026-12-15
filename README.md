@@ -1,8 +1,30 @@
 # Design Library
 
-**One Codex skill for 44 design tasks.** Ask for a concrete change, keep the project's existing design system, and check the result where people will use it.
+**One Codex skill for 44 design tasks.** Shape a page, tune typography, choreograph motion or design the controls around a 3D scene. Each guide gives you a small example and a way to check the result.
 
-[Browse the guides](skills/design-library/catalog.md) · [Install](#install) · [Review the sources](skills/design-library/security_best_practices_report.md) · [See the checks](https://github.com/burconsult/Design-Library/actions/workflows/check.yml)
+[Browse the guides](skills/design-library/catalog.md) · [Install](#install) · [Run the examples](examples/README.md) · [3D Library](https://github.com/burconsult/3D-Library) · [See the checks](https://github.com/burconsult/Design-Library/actions/workflows/check.yml)
+
+## Pelagic · a field guide that fits a phone
+
+[![Pelagic’s first plate pairs the title Atlantic Puffin and three measurements with an engraved bird in front of a vermilion sun.](docs/pelagic.jpg)](examples/README.md#pelagic)
+
+[Both phone layouts](examples/README.md#pelagic) · [HTML](examples/pelagic/index.html) · [CSS](examples/pelagic/plates.css) · [Illustrated pages guide](skills/design-library/references/meng-to/design-neoclassical-pages/guide.md)
+
+Turn the page from the puffin to the [northern gannet](docs/gannet-phone.jpg) and watch the tip of its long bill. To keep both portraits intact, the title moves above the bird on a phone and the measurements sit below. The text stays selectable and the plate links work without JavaScript.
+
+> Use `$design-library` to turn these two prints into a field guide. Keep the entire bill in view. Let me turn the page with the keyboard and check the longest name at 320 px.
+
+## Courtyard · two libraries, one light study
+
+[![A movable divider crosses a ceramics gallery. The left wall is in deep shade and reflected light warms the right side.](docs/courtyard.jpg)](examples/README.md#courtyard)
+
+[Comparison controls](examples/courtyard/index.html) · [Slider logic](examples/courtyard/study.js) · [Aligned images guide](skills/design-library/references/meng-to/reveal-ink-on-hover/guide.md) · [Blender scene](https://github.com/burconsult/3D-Library/blob/main/skills/3d-library/scripts/courtyard.py)
+
+[3D Library](https://github.com/burconsult/3D-Library) supplies two renders from the same camera. Design Library turns them into a comparison you can operate with a pointer or keyboard. In the [local demo](examples/README.md#courtyard), drag the divider across the bowl. Its glaze brightens while the rim stays put.
+
+> Use `$3d-library` to render the same room with zero and up to four light bounces. Use `$design-library` to compare the two frames on a phone. Keep the crop fixed and make each view available with one tap.
+
+## Reading modes · check the link colour
 
 ![Two versions of a mountain trail card. The underlined link has 6.36 to 1 contrast on paper and 4.86 to 1 on black.](docs/reading-modes.svg)
 
@@ -14,7 +36,8 @@ The [Flexoki guide](skills/design-library/references/curated/flexoki/guide.md) p
 
 | You want to… | Start with | Check the result |
 | --- | --- | --- |
-| Fit checkout controls on a phone | [UI Layouts](skills/design-library/references/curated/ui-layouts/guide.md) · [SmoothUI](skills/design-library/references/curated/smoothui/guide.md) | Try a long label, an error and keyboard navigation. |
+| Fit checkout controls on a phone | [Design-first UI](skills/design-library/references/meng-to/design-first-ui-prompting/guide.md) · [SmoothUI](skills/design-library/references/curated/smoothui/guide.md) | Try a long label, an error and keyboard navigation. |
+| Browse a row of projects | [UI Layouts](skills/design-library/references/curated/ui-layouts/guide.md) | Tab to the final project and check its action is fully visible. |
 | Set type for a product interface | [Mona Sans](skills/design-library/references/curated/mona-sans/guide.md) · [Maple Mono](skills/design-library/references/curated/maple-mono/guide.md) | Check ambiguous digits and zoomed labels. |
 | Explain a mechanism as the reader scrolls | [Scroll Craft](skills/design-library/references/curated/scroll-craft/guide.md) | Scrub backwards, check the joints and test reduced motion. |
 | Let people inspect a 3D object | [Orbit inspection](skills/design-library/references/meng-to/3d-orbit-inspect-demo/guide.md) | Return to the same camera pose and restore keyboard focus. |
@@ -27,13 +50,13 @@ Each short guide has a **Try it** example and a **Check** section. The [skill](s
 Use a full Git clone and Python 3.10+ on macOS or Linux. The main skill needs no extra Python packages, Node.js, API keys or model settings.
 
 ```sh
-git clone https://github.com/burconsult/Design-Library.git
-cd Design-Library
-python3 -B tools/check.py
+git clone https://github.com/burconsult/Design-Library.git &&
+cd Design-Library &&
+python3 -B tools/check.py &&
 python3 -B tools/install.py
 ```
 
-The installer copies the committed skill to `~/.codex/skills/design-library` or to `$CODEX_HOME/skills/design-library` if configured. It leaves your project directories alone. Open a fresh Codex session in any project and try a small request.
+The installer copies the committed skill to `~/.codex/skills/design-library`. If you set `CODEX_HOME`, use an absolute path. The skill then goes in `$CODEX_HOME/skills/design-library`. The examples and browser checks stay in the clone. Open a fresh Codex session in any project and try a small request.
 
 > Use `$design-library` to review this checkout at 360 px. Preserve the approved copy. Give me the two changes most likely to help a keyboard user and explain how to verify them.
 
@@ -48,14 +71,18 @@ For a scrolling scene, try a more specific brief.
 From the full clone, review incoming changes before installing a new snapshot.
 
 ```sh
-git fetch origin
-git diff HEAD..origin/main
-git merge --ff-only origin/main
-python3 -B tools/check.py
+git fetch origin && git diff HEAD..origin/main
+```
+
+After reviewing the diff, fast-forward your local `main` and install the checked version.
+
+```sh
+git merge --ff-only origin/main &&
+python3 -B tools/check.py &&
 python3 -B tools/install.py
 ```
 
-There is no automatic updater. Reinstalling an identical copy is safe. If the installer finds unfamiliar files or local changes, it stops. Back up that directory outside the skills folder and compare it with the checkout before retrying. A shallow clone can lack the history needed to recognize an older installation.
+There is no automatic updater. Reinstalling an identical copy is safe. If the installer finds an unfamiliar or edited installation, compare it with the checkout and move the old directory outside the skills folder before retrying. A shallow clone can lack the history needed to recognize an older installation.
 
 To uninstall, move the installed `design-library` directory outside the skills folder. The Git clone and your projects stay intact.
 

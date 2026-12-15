@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courtyard · Light study</title>
+  <link rel="stylesheet" href="study.css">
+  <script src="study.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="20" cy="20" r="17"/>
+        <path d="M20 3v34M25 4v32M30 6v28M35 12v16"/>
+      </svg>
+      <h1>Courtyard</h1>
+      <span>Light study</span>
+      <div role="group" aria-label="Comparison presets" hidden>
+        <button value="100">Direct</button>
+        <button value="50">Split</button>
+        <button value="0">Bounce</button>
+      </div>
+    </header>
+    <div class="view">
+      <img src="bounce.webp" width="1200" height="800" alt="Light reflected off the floor warms the wall behind two glazed vessels and brightens the plinth.">
+      <img class="direct" src="direct.webp" width="1200" height="800" alt="With direct light alone the same wall falls into shadow. The sun patch has the same outline.">
+      <span class="left">0 bounces</span>
+      <span class="right">Up to 4 bounces</span>
+      <div class="divider" aria-hidden="true" hidden>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M16 12L8 20L16 28M24 12L32 20L24 28"/>
+        </svg>
+      </div>
+      <input type="range" min="0" max="100" value="50" hidden
+             aria-label="Width of direct light on the left" aria-describedby="instructions">
+    </div>
+    <p id="instructions">Drag to compare, or use the arrow keys. Home shows bounced light and End shows direct light.</p>
+  </main>
+</body>
+</html>

@@ -8,6 +8,8 @@ Give the camera a slight lean on hover. Stop that movement on pointer press so t
 
 ## Check
 
-Compare the frames either side of selection. The object should start from its displayed position without a jump. Test touch rotation and keyboard dismissal. Closing should restore the object, camera and focus. With reduced motion, switch views directly.
+Compare the frames either side of selection. The object should start from its displayed position without a jump. Rotate it by touch. With reduced motion, switch views directly.
+
+Repeat using only the keyboard. Tab to Inspect and press Enter or Space. Focus should move to Close. Turn the object with the arrow keys and press Escape. Check that the original object and camera poses return and that focus lands on the button that opened the view.
 
 [Detailed reference](reference.md)

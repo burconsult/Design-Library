@@ -11,7 +11,7 @@ When the request spans categories, separate the decisions. For a scroll-driven o
 | Task | Guide | Source |
 | --- | --- | --- |
 | Plan hierarchy, copy, spacing and one controlled variation. | [design-first-ui-prompting](references/meng-to/design-first-ui-prompting/guide.md) | Meng To |
-| Choose a layout by the user’s task and check the awkward states. | [UI Layouts](references/curated/ui-layouts/guide.md) | [Core](security_best_practices_report.md#ui-layouts) |
+| Choose between a carousel and a grid. Keep the last item reachable. | [UI Layouts](references/curated/ui-layouts/guide.md) | [Core](security_best_practices_report.md#ui-layouts) |
 | Combine an editorial grid and type hierarchy with precise product labels. | [editorial-tech](references/meng-to/editorial-tech/guide.md) | Meng To |
 | Translate a print composition into responsive HTML and working controls. | [design-neoclassical-pages](references/meng-to/design-neoclassical-pages/guide.md) | Meng To |
 | Annotate an exploded view with lines that stay clear of the subject. | [technical-wireframe-info-layout](references/meng-to/technical-wireframe-info-layout/guide.md) | Meng To |
@@ -36,7 +36,7 @@ When the request spans categories, separate the decisions. For a scroll-driven o
 
 | Task | Guide | Source |
 | --- | --- | --- |
-| Keep hover, focus and dismissal coherent during UI transitions. | [SmoothUI](references/curated/smoothui/guide.md) | [Core](security_best_practices_report.md#smoothui) |
+| Show pending, success and failure states without losing focus or input. | [SmoothUI](references/curated/smoothui/guide.md) | [Core](security_best_practices_report.md#smoothui) |
 | Animate a control between two recognizable states. | [Morphicons](references/curated/morphicons/guide.md) | [Specialist](security_best_practices_report.md#morphicons) |
 | Apply a visual effect over working HTML with a fallback. | [Canvas UI](references/curated/canvas-ui/guide.md) | [Specialist](security_best_practices_report.md#canvas-ui) |
 | Align colour and ink plates for a local reveal with touch and keyboard alternatives. | [reveal-ink-on-hover](references/meng-to/reveal-ink-on-hover/guide.md) | Meng To |

@@ -1,6 +1,7 @@
 """Use only local data and disposable installations, including on CI."""
 
 import contextlib
+from html.parser import HTMLParser
 import io
 import os
 from pathlib import Path
@@ -19,8 +20,25 @@ import install
 
 
 class Documentation(unittest.TestCase):
+    def test_demo_assets(self):
+        class Assets(HTMLParser):
+            def handle_starttag(self, tag, attrs):
+                if tag in {"img", "script", "link"}:
+                    assets.append(dict(attrs)["href" if tag == "link" else "src"])
+
+        for name in ("pelagic", "courtyard"):
+            folder = ROOT / "examples" / name
+            assets = []
+            parser = Assets()
+            parser.feed((folder / "index.html").read_text(encoding="utf-8"))
+            parser.close()
+            self.assertTrue(assets)
+            for asset in assets:
+                with self.subTest(example=name, asset=asset):
+                    check.local_file(folder, folder, asset)
+
     def test_local_links(self):
-        for doc in [*ROOT.glob("*.md"), *ROOT.glob("evals/*.md")]:
+        for doc in [*ROOT.glob("*.md"), *ROOT.glob("evals/*.md"), *ROOT.glob("examples/**/*.md")]:
             for raw in check.LINK.findall(doc.read_text(encoding="utf-8")):
                 url = urlsplit(raw.strip("<>"))
                 if url.scheme in ("https", "http", "mailto") or not url.path:

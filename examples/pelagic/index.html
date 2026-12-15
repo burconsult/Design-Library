@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pelagic · Seabirds of the North Atlantic</title>
+  <link rel="stylesheet" href="plates.css">
+</head>
+<body>
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute">
+    <symbol id="mark" viewBox="0 0 64 44">
+      <circle cx="30" cy="22" r="20" fill="var(--accent)"/>
+      <path fill="currentColor" d="M0 6Q19 8 33 20Q48 5 64 6Q46 12 37 25L46 25L39 28L33 29L19 42L26 28Q20 17 0 6Z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 32 32">
+      <path d="M3 16H28M17 5L28 16L17 27" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+  </svg>
+  <main>
+    <article id="puffin" tabindex="-1" aria-labelledby="puffin-title">
+      <header>
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <strong>Pelagic</strong>
+        <span>Seabirds of the<br>North Atlantic</span>
+      </header>
+      <div class="title">
+        <p class="plate">Plate 01</p>
+        <h1 id="puffin-title">Atlantic<br>Puffin</h1>
+        <i lang="la">Fratercula arctica</i>
+      </div>
+      <img src="puffin.webp" width="1254" height="1254" alt="A puffin in profile with a ridged orange bill and black cap against a vermilion sun.">
+      <dl>
+        <div><dt>Length</dt><dd>26–29 cm</dd></div>
+        <div><dt>Wingspan</dt><dd>47–63 cm</dd></div>
+        <div><dt>Weight</dt><dd>320–480 g</dd></div>
+      </dl>
+      <a href="#gannet">
+        <svg aria-hidden="true"><use href="#arrow"/></svg>
+        <span><small>Next plate</small>Northern Gannet</span>
+      </a>
+    </article>
+
+    <article id="gannet" tabindex="-1" aria-labelledby="gannet-title">
+      <header>
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <strong>Pelagic</strong>
+        <span>Seabirds of the<br>North Atlantic</span>
+      </header>
+      <div class="title">
+        <p class="plate">Plate 02</p>
+        <h1 id="gannet-title">Northern<br>Gannet</h1>
+        <i lang="la">Morus bassanus</i>
+      </div>
+      <img src="gannet.webp" width="1254" height="1254" alt="A gannet with a long pointed bill, gold crown and pale blue eye against an ultramarine sun.">
+      <dl>
+        <div><dt>Length</dt><dd>87–100 cm</dd></div>
+        <div><dt>Wingspan</dt><dd>165–180 cm</dd></div>
+        <div><dt>Weight</dt><dd>2.4–3.6 kg</dd></div>
+      </dl>
+      <a href="#puffin">
+        <svg aria-hidden="true"><use href="#arrow"/></svg>
+        <span><small>Previous plate</small>Atlantic Puffin</span>
+      </a>
+    </article>
+  </main>
+</body>
+</html>
