@@ -1,0 +1,84 @@
+* { box-sizing: border-box }
+:root {
+  --moon: #fff4ca;
+  --ink: #291946;
+  --paper: #ffcabc;
+  --accent: #98240f;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: #f6f3ed;
+  accent-color: var(--ink);
+}
+body { width: min(94%, 78rem); margin: 0 auto 2rem }
+header, .tools, .tools label, .venue, .details { display: flex; align-items: center; flex-wrap: wrap }
+header { justify-content: space-between; padding: 1rem 0; gap: .5rem; font-size: .96rem }
+header strong span { color: var(--accent); margin-inline: .3em }
+.tools { column-gap: 1.2em }
+.tools label { min-height: 2.8em; cursor: pointer; gap: .4em }
+input { margin: 0; width: 1.15em; height: 1.15em; font: inherit; cursor: pointer }
+main { container-type: inline-size }
+.print {
+  background: var(--paper);
+  display: grid;
+  position: relative;
+  padding-inline: 5%;
+  grid-template-columns: 1fr 1.618034fr;
+  grid-template-rows: 1fr auto;
+  align-items: center;
+}
+.type { padding: 4.7cqw 0 2cqw }
+p, h1 { margin: 0 }
+.venue, legend { font-weight: 700; font-size: max(.83rem, 1.25cqw); text-transform: uppercase; letter-spacing: .15em }
+.venue { gap: .65em }
+.venue span { font-family: Georgia, serif; color: var(--accent); font-size: 2.2em; line-height: 1 }
+h1 {
+  margin: 4cqw 0 2cqw -.045em;
+  font: 400 11.85cqw/.87 "Bodoni 72", "Times New Roman", serif;
+  letter-spacing: -.041em;
+}
+h1 em { display: block; font-weight: 400; letter-spacing: -.037em; color: var(--accent) }
+.details { gap: .68em; font: 500 max(1.2rem, 2.45cqw)/1.35 Baskerville, Georgia, serif }
+.details [aria-hidden] { color: var(--accent); font-size: .7em }
+fieldset { border: 0; margin: 0; padding: 0 2cqw 4.4cqw 0; min-width: 0; grid-column: 1 }
+legend { padding: 0; margin-bottom: 1em }
+.hours { display: flex; flex-wrap: wrap; gap: .4em; font-size: max(1rem, 1.55cqw) }
+.hours label { position: relative; flex: 1 0 auto; cursor: pointer }
+.hours span { display: block; text-align: center; padding: .65em .5em; border: 1.5px solid; border-radius: 100%; font-weight: 600 }
+.hours input { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100% }
+.hours input:checked + span { background: var(--ink); color: var(--moon); border-color: var(--ink); text-decoration: underline; text-underline-offset: .18em }
+.hours input:focus-visible + span { outline: .15em solid var(--accent); outline-offset: .12em }
+.hours label:hover span { box-shadow: inset 0 0 0 2px var(--ink) }
+.caption { margin-top: .8em; font: italic max(1.16rem, 2cqw)/1.25 Baskerville, Georgia, serif }
+.plate { display: block; width: 100%; align-self: end; grid-area: 1 / 2 / 3 / 3 }
+.early, .mid, .late, .guide { display: none }
+.print:has(#early:checked) .early, .print:has(#mid:checked) .mid, .print:has(#late:checked) .late { display: inline }
+body:has(#mono:checked) main { filter: grayscale(1) }
+.guide {
+  position: absolute; inset: 0 5%; pointer-events: none; grid-template-columns: inherit;
+  border-inline: 1px dashed var(--ink);
+}
+.guide b { padding: 0 .75em; font: bold .875rem/1.6 monospace }
+.guide b:first-child { border-right: 2px dashed var(--ink); text-align: right }
+body:has(#grid:checked) .guide { display: grid }
+
+@container (width < 48rem) {
+  .print { padding-inline: 6%; grid-template-columns: 100%; grid-template-rows: auto auto auto }
+  .type { text-align: center; padding-top: 7cqw }
+  .venue, .details, .hours { justify-content: center }
+  h1 { font-size: max(2.55rem, 15cqw); line-height: .98; margin: 4cqw auto 3cqw; word-spacing: .07em }
+  h1 em { display: inline }
+  .plate { grid-area: 3 / 1; width: 100% }
+  fieldset { padding: 3cqw 0 0; text-align: center; width: min(100%, 23rem); margin: auto }
+  legend { margin: 0 auto }
+  .guide { inset: 0 6%; grid-template-columns: 1fr 1.618034fr }
+  .guide b { font-size: min(.75rem, 3.6cqw) }
+}
+@container (width < 14rem) {
+  h1 em { display: block }
+  .hours label { flex-basis: 100% }
+  .details { flex-direction: column; gap: 0 }
+  .details [aria-hidden] { display: none }
+}
+@media (forced-colors: active) {
+  .hours input:checked + span { border-color: Highlight }
+}

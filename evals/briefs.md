@@ -79,3 +79,21 @@ Two independent readers chose from the same three libraries before and after the
 > Plan a ten-second launch film at 25 fps and a landing page that embeds it. A rotating 3D bell appears on master frames [50, 125). Render eight extra frames on each side. The chime lands on source frame 48, counting from zero. Preserve the approved title and booking link on desktop and phone.
 
 A separate reader used Video for the 250-frame master, Design for the crops and working link, and 3D for a 91-frame shot including the handles. It placed source frames [8, 83) in the edit, mapping the chime to master frame 90 at 3.60 seconds. It proposed inspecting frames 49/50 and 124/125, listening around the chime and testing booking with media blocked. This was a plan only.
+
+## Creative freedom and composition · 17 December 2026
+
+Independent readers tried short briefs without seeing one another’s answers. The results below describe proposals. Only the separate **Night Garden** study was built and checked in a browser.
+
+| Try this | Observed response | What to check on a new attempt |
+| --- | --- | --- |
+| “Don’t go nuts.” The FAQ overlaps the order total at 320 px. | The reader checked positioning and wrapping, then suggested moving the link below the price. | Keep the repair local and test keyboard focus and enlarged text. |
+| “A little spice.” A monochrome ticket confirmation has 920 px inside the margins, a 20 px gutter and a 358 px minimum small column. Try the golden mean. | The reader rejected a 344 px column, chose 540 and 360, and turned the gutter into a ticket perforation. | Check the actual reference, keep the QR clear and stack before the minimum fails. |
+| A director wants a surprise. A museum values its chronological programme. Replacing it would take most of the budget. | The reader asked whether discovery could change, then proposed a small optional prototype using object details. | Ask about the consequential choice once. Keep the confirmed flow usable. |
+| “Go totally nuts.” Give a town river clean-up one memorable interaction and a phone test. | A reader proposed a town portrait that gained a pair of boots after each confirmed registration. | Preserve registration without the effect. Check the first visitor, a failed submission and a crowded scene. |
+| “Surprise me. You decide.” Plan a bright planetarium ticket page, 3D companion and six-second silent film for children who dislike the dark. | One ticket folded into a booster seat so the Sun could see the show. The promise that the lights stay on remained visible across the page and film. | Check the fold at phone size and the message from the doorway. Keep booking usable without 3D. |
+
+The original library already produced an inventive river pitch, a complaint written by the river. One draft of the new guides used a flowering shadow as its worked example. Two early pitches used reflections or shadows. We moved that story to the READMEs and asked readers to develop ideas from the brief first. The river still inspired a reflection, while a kettle lighting proposal moved from a pouring shadow to a boiling window reflection. These small trials show possible decisions. They cannot measure originality or establish a causal effect.
+
+### Night Garden
+
+The [poster](../examples/night-garden/index.html) puts the design principles into practice. Chromium passed the [example checks](../examples/README.md#browser-checks) from 320 to 1,500 px, including doubled root text at 320 px. Inspection of phone and desktop captures led to looser title spacing and clearer labels on the proportion guide. The declared solid colours give contrast ratios of 10.91∶1 for dark ink on pink, 5.56∶1 for red on pink and 14.41∶1 for the selected hour. These figures apply to the colour pairs only. Physical devices and screen readers were outside the test.

@@ -1,6 +1,6 @@
 # Design Library
 
-**One Codex skill for 45 design tasks.** Shape a page, tune typography, choreograph motion or design the controls around a 3D scene. Each guide gives you a small example and a way to check the result.
+**One Codex skill for 47 design tasks.** Shape a page, tune typography, choreograph motion or design the controls around a 3D scene. Each guide gives you a small example and a way to check the result.
 
 [Browse the guides](skills/design-library/catalog.md) · [Choose a library](#choose-a-library) · [Install](#install) · [Run the examples](examples/README.md) · [See the checks](https://github.com/burconsult/Design-Library/actions/workflows/check.yml)
 
@@ -31,6 +31,16 @@ Turn the page from the puffin to the [northern gannet](docs/gannet-phone.jpg) an
 > Use `$design-library` to design a reading card for light and dark mode. Keep our type scale. Choose a background, text and link colour from Flexoki. Show the link contrast for each mode.
 
 The [Flexoki guide](skills/design-library/references/curated/flexoki/guide.md) pairs each colour with its role. The example above uses `#205EA6` on `#FFFCF0` and `#4385BE` on `#100F0F`. An underline keeps the link recognizable in both modes. The [palette](skills/design-library/references/curated/flexoki/palette.json) is available locally.
+
+## How far can the idea go?
+
+Tell the skill in your own words. “Keep the structure and add a little spice” might change a single gesture. “Rethink how people browse” opens up the layout. “Go totally nuts, you decide” gives it room to invent the experience. You can also open up one part and protect another. If the difference matters and the brief leaves it unresolved, the skill asks one concrete question.
+
+Try **Night Garden**. What if the shadow of a flower opened before the flower did? Pick an hour in the [offline poster](examples/night-garden/index.html). The bud stays closed. The shadow unfurls. Switch on **Show proportions** or **Greyscale** to see how the composition holds together.
+
+[![Night Garden poster with a closed scarlet bud beside a fully open violet shadow at 22:00.](docs/night-garden.jpg)](examples/README.md#night-garden)
+
+[Creative direction](skills/design-library/references/foundations/creative-direction/guide.md) helps find a premise specific to your project. [Composition and colour](skills/design-library/references/foundations/composition/guide.md) tests the result against the content, from white space and type to colour contrast and the golden mean.
 
 ## Find a starting point
 
@@ -105,6 +115,7 @@ To uninstall, move the installed `design-library` directory outside the skills f
 
 ## How the library was built
 
+- **2 original guides** connect creative freedom with the foundations of composition.
 - **21 Meng To guides** cover interface design, spatial scenes, animation and character work.
 - **3 posts.design guides** cover reference measurement, device framing and coordinated social images.
 - **21 curated guides** distil techniques from reviewed sources. They include 119 Flexoki colours and an index of 1,595 Fluent Emoji names and Unicode sequences. Fonts, emoji artwork, third-party extensions and new executable skills are excluded.

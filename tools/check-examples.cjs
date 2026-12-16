@@ -103,9 +103,39 @@ async function verify(browser, width, large = false) {
   await page.mouse.move(box.x + box.width / 4, box.y + box.height / 2);
   await page.mouse.up();
   await expectCut(25);
+
+  await open('night-garden');
+  const poster = page.locator('.print');
+  const hours = page.getByRole('radio');
+  async function expectHour(index) {
+    assert.equal(await hours.nth(index).isChecked(), true);
+    const state = await hours.nth(index).getAttribute('id');
+    assert.equal(await poster.locator('.caption span:visible').getAttribute('class'), state);
+    assert.equal(await poster.locator('svg .' + state).isVisible(), true);
+    for (const name of ['early', 'mid', 'late'].filter(name => name !== state)) {
+      assert.equal(await poster.locator('svg .' + name).isVisible(), false);
+    }
+    await checkLayout(page);
+  }
+  await expectHour(2);
+  if (width === 1200) await shot(page, 'night-garden');
+  await hours.nth(2).press('ArrowLeft');
+  await expectHour(1);
+  if (phone) await hours.first().tap();
+  else await hours.first().click();
+  await expectHour(0);
+  await hours.first().press('ArrowLeft');
+  await expectHour(2);
+  await page.getByLabel('Show proportions').check();
+  const columns = await page.locator('.guide b').evaluateAll(cells =>
+    cells.map(cell => cell.getBoundingClientRect().width));
+  assert.ok(Math.abs(columns[1] / columns[0] - 1.618) < 0.01);
+  await page.getByLabel('Greyscale').check();
+  assert.equal(await page.locator('main').evaluate(el => getComputedStyle(el).filter), 'grayscale(1)');
+  await checkLayout(page);
   assert.deepEqual(errors, []);
   await page.close();
-  console.log('Passed both examples at ' + width + 'px' + (large ? ' with a doubled root text size' : ''));
+  console.log('Passed three examples at ' + width + 'px' + (large ? ' with a doubled root text size' : ''));
 }
 
 (async () => {

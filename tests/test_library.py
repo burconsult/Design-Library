@@ -26,7 +26,7 @@ class Documentation(unittest.TestCase):
                 if tag in {"img", "script", "link"}:
                     assets.append(dict(attrs)["href" if tag == "link" else "src"])
 
-        for name in ("pelagic", "courtyard"):
+        for name in ("pelagic", "courtyard", "night-garden"):
             folder = ROOT / "examples" / name
             assets = []
             parser = Assets()

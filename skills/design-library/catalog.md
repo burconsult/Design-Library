@@ -10,7 +10,9 @@ For a scroll-driven object, use Scroll Craft for the narrative and Three.js Scro
 
 | Task | Guide | Source |
 | --- | --- | --- |
-| Plan hierarchy, copy, spacing and one controlled variation. | [design-first-ui-prompting](references/meng-to/design-first-ui-prompting/guide.md) | Meng To |
+| Decide how far to reinvent a design and make the idea carry through. | [Creative direction](references/foundations/creative-direction/guide.md) | Original |
+| Balance a layout, test proportions, organise type and space, or diagnose colour. | [Composition and colour](references/foundations/composition/guide.md) | Original |
+| Refine hierarchy, copy or spacing by isolating one variable. | [design-first-ui-prompting](references/meng-to/design-first-ui-prompting/guide.md) | Meng To |
 | Compose or repair a cinematic hero or landing page, or write a website builder prompt. Keep the action clear as the image changes. | [MotionSites](references/curated/motionsites/guide.md) | [Specialist](security_best_practices_report.md#motionsites) |
 | Choose between a carousel and a grid. Keep the last item reachable. | [UI Layouts](references/curated/ui-layouts/guide.md) | [Core](security_best_practices_report.md#ui-layouts) |
 | Combine an editorial grid and type hierarchy with precise product labels. | [editorial-tech](references/meng-to/editorial-tech/guide.md) | Meng To |

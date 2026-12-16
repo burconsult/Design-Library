@@ -1,6 +1,6 @@
 # Try the designs
 
-Open either `index.html` in a browser from the [repository clone](../README.md#install). Keep its neighbouring files together. Both examples run offline without a build, a local server or a Codex installation. GitHub displays the source and the screenshots.
+Open any example’s `index.html` in a browser from the [repository clone](../README.md#install). Keep its neighbouring files together. All three run offline without a build, a local server or a Codex installation. GitHub displays the source and the screenshots.
 
 ## Pelagic
 
@@ -24,13 +24,21 @@ Watch the edge of the plinth while moving the divider. Both images occupy the sa
 
 The [3D Library exercise](https://github.com/burconsult/3D-Library/blob/cb3d7b7e9a724c509a6e85381ad7cfb89336fdfe/evals/briefs.md) explains how to rebuild the scene. The local WebP files are lossless copies of its [zero-bounce](https://github.com/burconsult/3D-Library/blob/cb3d7b7e9a724c509a6e85381ad7cfb89336fdfe/docs/direct.png) and [up-to-four-bounce](https://github.com/burconsult/3D-Library/blob/cb3d7b7e9a724c509a6e85381ad7cfb89336fdfe/docs/bounce.png) renders.
 
+## Night Garden
+
+Open [night-garden/index.html](night-garden/index.html) in a current browser. Try 20:00, 21:00 and 22:00 by touch or with the arrow keys. The same bud casts three different silhouettes. The printed caption follows the selected hour. This is a fictional poster study. No booking is made.
+
+**Show proportions** marks the golden section inside the side margins. At desktop width the left column holds the title and times while the right gives the shadow room to open. On a phone the guide is still available for comparison, but the design stacks so neither column has to squeeze. Try **Greyscale** to check the relative weight of the red title, dark flower, selected time and warm ground. The underline keeps the choice visible without colour.
+
+The original illustration uses inline SVG. [CSS](night-garden/print.css) uses `:has()` and container queries to show the selected state and change the layout. No images, fonts or scripts are downloaded.
+
 ## Browser checks
 
-The optional [check script](../tools/check-examples.cjs) uses Node.js, a locally resolvable `playwright` package and full Chromium. From the repository root, run the first command to check both examples. Run the second only to replace the four JPEG captures in `docs/`.
+The optional [check script](../tools/check-examples.cjs) uses Node.js, a locally resolvable `playwright` package and full Chromium. From the repository root, run the first command to check all three examples. Run the second only to replace the five JPEG captures in `docs/`.
 
 ```sh
 node tools/check-examples.cjs
 node tools/check-examples.cjs --capture
 ```
 
-The checks cover eight widths from 320 to 1,500 CSS pixels, plus 320 px with a doubled root font size. They exercise links, history, keyboard input, emulated taps, presets and dragging. Check the captures visually as well. System fonts can change line lengths across platforms.
+The checks cover eight widths from 320 to 1,500 CSS pixels, plus 320 px with a doubled root font size. They exercise links, history, keyboard input, emulated taps, presets, dragging, all three flower states, the guide ratio and greyscale. Check the captures visually as well. System fonts can change line lengths across platforms.
