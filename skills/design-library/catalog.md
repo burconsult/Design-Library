@@ -4,13 +4,14 @@ Use the **task** to choose a local guide. Each guide offers a practical example 
 
 **[UI](#ui-layout-and-critique)** · **[Type and colour](#type-colour-and-graphics)** · **[Motion](#interaction-and-motion)** · **[3D](#3d-scenes-and-characters)** · **[Launch](#launch-and-handoff)**
 
-When the request spans categories, separate the decisions. For a scroll-driven object, use Scroll Craft for the narrative and Three.js Scroll Worlds only if the story needs a persistent 3D environment. For a store campaign, plan the sequence before framing individual screenshots.
+For a scroll-driven object, use Scroll Craft for the narrative and Three.js Scroll Worlds only if the story needs a persistent 3D environment. For a store campaign, plan the sequence before framing individual screenshots. For motion graphics, use this catalog to settle visual hierarchy and reading order. An editable film timeline belongs in Video Library when available.
 
 ## UI, layout and critique
 
 | Task | Guide | Source |
 | --- | --- | --- |
 | Plan hierarchy, copy, spacing and one controlled variation. | [design-first-ui-prompting](references/meng-to/design-first-ui-prompting/guide.md) | Meng To |
+| Compose or repair a cinematic hero or landing page, or write a website builder prompt. Keep the action clear as the image changes. | [MotionSites](references/curated/motionsites/guide.md) | [Specialist](security_best_practices_report.md#motionsites) |
 | Choose between a carousel and a grid. Keep the last item reachable. | [UI Layouts](references/curated/ui-layouts/guide.md) | [Core](security_best_practices_report.md#ui-layouts) |
 | Combine an editorial grid and type hierarchy with precise product labels. | [editorial-tech](references/meng-to/editorial-tech/guide.md) | Meng To |
 | Translate a print composition into responsive HTML and working controls. | [design-neoclassical-pages](references/meng-to/design-neoclassical-pages/guide.md) | Meng To |

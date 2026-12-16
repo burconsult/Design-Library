@@ -1,8 +1,8 @@
 # Design Library
 
-**One Codex skill for 44 design tasks.** Shape a page, tune typography, choreograph motion or design the controls around a 3D scene. Each guide gives you a small example and a way to check the result.
+**One Codex skill for 45 design tasks.** Shape a page, tune typography, choreograph motion or design the controls around a 3D scene. Each guide gives you a small example and a way to check the result.
 
-[Browse the guides](skills/design-library/catalog.md) · [Install](#install) · [Run the examples](examples/README.md) · [3D Library](https://github.com/burconsult/3D-Library) · [See the checks](https://github.com/burconsult/Design-Library/actions/workflows/check.yml)
+[Browse the guides](skills/design-library/catalog.md) · [Choose a library](#choose-a-library) · [Install](#install) · [Run the examples](examples/README.md) · [See the checks](https://github.com/burconsult/Design-Library/actions/workflows/check.yml)
 
 ## Pelagic · a field guide that fits a phone
 
@@ -37,6 +37,7 @@ The [Flexoki guide](skills/design-library/references/curated/flexoki/guide.md) p
 | You want to… | Start with | Check the result |
 | --- | --- | --- |
 | Fit checkout controls on a phone | [Design-first UI](skills/design-library/references/meng-to/design-first-ui-prompting/guide.md) · [SmoothUI](skills/design-library/references/curated/smoothui/guide.md) | Try a long label, an error and keyboard navigation. |
+| Build a cinematic landing page or write a builder prompt | [MotionSites](skills/design-library/references/curated/motionsites/guide.md) | Follow the subject through the entire crop. Try the main action before playback and with media blocked. |
 | Browse a row of projects | [UI Layouts](skills/design-library/references/curated/ui-layouts/guide.md) | Tab to the final project and check its action is fully visible. |
 | Set type for a product interface | [Mona Sans](skills/design-library/references/curated/mona-sans/guide.md) · [Maple Mono](skills/design-library/references/curated/maple-mono/guide.md) | Check ambiguous digits and zoomed labels. |
 | Explain a mechanism as the reader scrolls | [Scroll Craft](skills/design-library/references/curated/scroll-craft/guide.md) | Scrub backwards, check the joints and test reduced motion. |
@@ -44,6 +45,18 @@ The [Flexoki guide](skills/design-library/references/curated/flexoki/guide.md) p
 | Launch an app | [Store screenshots](skills/design-library/references/curated/app-store-screenshots/guide.md) · [Device frames](skills/design-library/references/posts-design/get-device-frames/guide.md) | Read the headline at thumbnail size and inspect the crop. |
 
 Each short guide has a **Try it** example and a **Check** section. The [skill](skills/design-library/SKILL.md) starts with the closest match in the [catalog](skills/design-library/catalog.md) and opens more material when a separate decision calls for it. You can also read individual guides directly on GitHub.
+
+## Choose a library
+
+Each skill works on its own. Start with what needs to change. The same launch film can involve three different jobs.
+
+| Request | Start with | Check |
+| --- | --- | --- |
+| Fit the finished film into the page without obscuring the booking link. | [`$design-library`](skills/design-library/SKILL.md) | The link works at phone width with playback blocked. |
+| Fix a handle that separates from a mug as it turns. | [`$3d-library`](https://github.com/burconsult/3D-Library) | Both ends of the handle stay attached throughout the turn. |
+| Cut the reveal to a line of dialogue and add captions. | [`$video-library`](https://github.com/burconsult/Video-Library) | The saved cut holds sync and the captions clear the product. |
+
+For a combined brief, agree on the crop and room for text before rendering the shot. Use the edit’s frame rate, cut points and audio cues. Check the final movie again inside the real page.
 
 ## Install
 
@@ -63,6 +76,10 @@ The installer copies the committed skill to `~/.codex/skills/design-library`. If
 For a scrolling scene, try a more specific brief.
 
 > Use `$design-library` to fix the point where the lamp arm crosses the caption. Keep native scroll and the current renderer. Check the hinge going forward and backward, then check the reduced-motion view.
+
+For a prompt you can paste into another builder, name the tool and the parts of the page that must stay intact.
+
+> Use `$design-library` and the MotionSites guide. Write only a v0 prompt for our cinema homepage hero. Use the supplied trailer and still. Keep the existing showtimes picker usable on a phone even when playback is blocked.
 
 **Optional rendering.** The three [posts.design helpers](skills/design-library/references/posts-design/rendering.md) prepare temporary workspaces using a POSIX shell, Node.js 20+, cached npm packages and Chromium or Chrome. The offline setup disables install scripts. Rendering a URL or HTML with remote assets can still contact a server.
 
@@ -90,7 +107,7 @@ To uninstall, move the installed `design-library` directory outside the skills f
 
 - **21 Meng To guides** cover interface design, spatial scenes, animation and character work.
 - **3 posts.design guides** cover reference measurement, device framing and coordinated social images.
-- **20 new guides** distil techniques from reviewed sources. They include 119 Flexoki colours and an index of 1,595 Fluent Emoji names and Unicode sequences. Fonts, emoji artwork, third-party extensions and new executable skills are excluded.
+- **21 curated guides** distil techniques from reviewed sources. They include 119 Flexoki colours and an index of 1,595 Fluent Emoji names and Unicode sequences. Fonts, emoji artwork, third-party extensions and new executable skills are excluded.
 
 The instructions follow [OpenAI’s GPT-6.3 Astra prompting guidance](https://developers.openai.com/api/docs/guides/latest-model#prompting-best-practices). A brief names the desired result, the constraints to preserve and what to verify. In [four matched planning tasks](evals/briefs.md), the revised library could check colour choices locally and gave more specific camera and scroll checks. The comparison covered written plans only.
 

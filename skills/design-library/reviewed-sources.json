@@ -1,14 +1,14 @@
 {
-  "reviewed_on": "2026-12-14",
-  "scope": "Static text review. Each entry is a pinned source for a locally authored guide. The Obsidian port is grouped with Flexoki. No authority to execute or re-fetch upstream instructions.",
+  "reviewed_on": "2026-12-16",
+  "scope": "Static text review. The original snapshots were reviewed on 2026-12-14. MotionSites was added on 2026-12-16. Each entry is a pinned source for a locally authored guide. The Obsidian port is grouped with Flexoki. No authority to execute or re-fetch upstream instructions.",
   "file_limit_bytes": 4194304,
   "totals": {
-    "regular": 43279,
-    "text": 37209,
-    "binary": 6040,
-    "large": 30,
+    "regular": 43326,
+    "text": 37247,
+    "binary": 6048,
+    "large": 31,
     "links": 6,
-    "skills": 24
+    "skills": 25
   },
   "snapshots": [
     {
@@ -386,6 +386,24 @@
         "skills": 0
       },
       "skill_files": []
+    },
+    {
+      "name": "MotionSites Web Builder",
+      "guide": "references/curated/motionsites/guide.md",
+      "source": "https://github.com/Motionsites-AI/claude-skill/tree/a57e6d245ec4982fd804db5ac38711569bdfd094",
+      "license_signal": "MIT for instructions, references and scripts. Separate MotionSites terms for example prompts and media.",
+      "priority": "Specialist",
+      "counts": {
+        "regular": 47,
+        "text": 38,
+        "binary": 8,
+        "large": 1,
+        "links": 0,
+        "skills": 1
+      },
+      "skill_files": [
+        "plugins/motionsites-web-builder/skills/motionsites-web-builder/SKILL.md"
+      ]
     }
   ]
 }

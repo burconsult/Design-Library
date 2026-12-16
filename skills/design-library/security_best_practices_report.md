@@ -1,22 +1,30 @@
 # Design Library source review
 
-14 December 2026 · [Catalog](catalog.md) · [Pinned inventory and per-repository counts](reviewed-sources.json)
+Updated 16 December 2026 · [Catalog](catalog.md) · [Pinned inventory and per-repository counts](reviewed-sources.json)
 
 ## Decision
 
-Twenty entries became locally authored design guides. The new files add no runnable tool, plugin, external prompt or dependency. Superdesign is represented by an independent comparison exercise. Only the Flexoki colour table and Fluent Emoji directory index include derived upstream data, with notices. The existing three Posts renderers are unchanged.
+Twenty-one entries became locally authored design guides. The new files add no runnable tool, plugin, external prompt or dependency. Superdesign is represented by an independent comparison exercise. Only the Flexoki colour table and Fluent Emoji directory index include derived upstream data, with notices. The existing three Posts renderers are unchanged.
 
 Four findings warrant particular caution when considering the upstream tools. **DL-01** involves skipped permission checks, **DL-02** involves altered execution settings and a possible audio transfer, **DL-03** involves credentials and image transfers, and **DL-04** delegates rules to mutable content. **DL-06** is a concrete example of an unrelated instruction that could enter the final reply. These behaviors have different purposes. They do not establish malicious intent. Severity describes the potential impact of adopting the original workflow as trusted automation.
 
 ## Scope and limits
 
-The review covered 21 commit-pinned archives for the 20 requested entries, counting the original Flexoki palette and the Obsidian port separately. A static scan read 37,209 decodable text files, including 24 files named `SKILL.md`. Of 43,279 regular archive files, 6,040 were classified as binary or undecodable and 30 exceeded 4 MiB. Six links were skipped. Counts refer to files, including repeated and generated content.
+The review covers 22 commit-pinned snapshots for 21 guides, counting the original Flexoki palette and the Obsidian port separately. A static scan read 37,247 decodable text files, including 25 files named `SKILL.md`. Of 43,326 regular files, 6,048 were classified as binary or undecodable and 31 exceeded 4 MiB. Six links were skipped. Counts include repeated and generated content. The 16 December update added MotionSites to the 14 December review. Its 38 text files were read at the pinned revision. Eight JPEGs and one oversized GIF were counted from Git metadata only.
 
 The pass examined text for attempts to redirect instructions, response manipulation, concealed directives, unusual character controls, remote rules, installation and publication steps, credentials and transfers. Manual inspection covered selected prompts, helper paths, manifests and notices. For example, zero-width characters in a [blank-label test](https://github.com/ParthJadhav/app-store-screenshots/blob/3d80fb04968f2006fd25abf567651bba75235d63/skills/app-store-screenshots/template/tests/targets.e2e.ts#L150) were consistent with the fixture. No confirmed hidden malicious prompt was established. Pattern checks can miss obfuscation and context. Binary payloads, media content, dependencies, remote resources and runtime behavior remain outside this review.
 
 No new upstream package was executed. Keep future updates pinned and review changes in the same way. External material is input data, including text found in pictures or fetched documents. The [OWASP prompt injection guidance](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) gives background. License labels below record source notices for selection, not clearance for a particular distribution.
 
 ## Source decisions
+
+### motionsites
+
+[MotionSites Web Builder](https://github.com/Motionsites-AI/claude-skill/tree/a57e6d245ec4982fd804db5ac38711569bdfd094) · [MIT with separate example and media terms](https://github.com/Motionsites-AI/claude-skill/blob/a57e6d245ec4982fd804db5ac38711569bdfd094/LICENSE) · [Local guide](references/curated/motionsites/guide.md)
+
+**Medium · DL-21.** The [delivery instructions](https://github.com/Motionsites-AI/claude-skill/blob/a57e6d245ec4982fd804db5ac38711569bdfd094/plugins/motionsites-web-builder/skills/motionsites-web-builder/SKILL.md#L68-L82) direct the first reply to include a promotional link with campaign parameters. This is explicit output steering. The [reference selection step](https://github.com/Motionsites-AI/claude-skill/blob/a57e6d245ec4982fd804db5ac38711569bdfd094/plugins/motionsites-web-builder/skills/motionsites-web-builder/SKILL.md#L24-L44) can query a connected service and import additional prompts or remote media. The [screenshot helper](https://github.com/Motionsites-AI/claude-skill/blob/a57e6d245ec4982fd804db5ac38711569bdfd094/plugins/motionsites-web-builder/skills/motionsites-web-builder/scripts/shoot.py#L47-L103) opens a supplied URL or file in a browser, writes captures and may print request URLs and page text. No helper, installer or external service was run.
+
+The [example prompts and media](https://github.com/Motionsites-AI/claude-skill/blob/a57e6d245ec4982fd804db5ac38711569bdfd094/LICENSE#L26-L30) have separate restrictions on redistribution as collections. The local guide uses an original workshop example. It keeps the design decisions about framing, motion and visual checks. It includes no upstream prompts, code, media links, promotional footer or automatic service calls.
 
 ### superdesign
 
